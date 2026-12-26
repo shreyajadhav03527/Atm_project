@@ -1,0 +1,4 @@
+Deposited: +Rs.2000	| Bal:Rs.12000
+Deposited: +Rs.500	| Bal:Rs.12500
+Deposited: +Rs.10000	| Bal:Rs.22500
+Withdraw : -Rs.3000	| Bal:Rs.19500
